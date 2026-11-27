@@ -25,13 +25,6 @@ Technical areas I have worked on:
 - Improved security and data correctness around RBAC, tenant isolation, audit trails, and privacy-safe deletion.
 - Shipped test-heavy changes with unit, integration, e2e, typecheck, lint, and build validation.
 
-## Public Repos
-
-- [llama-infrence-server](https://github.com/ahammednibras8/llama-infrence-server) - local LLM inference server work around llama.cpp, RAM use, throughput, and concurrency behavior.
-- [applemusicdiscord](https://github.com/ahammednibras8/applemusicdiscord) - Apple Music metadata to Discord Rich Presence, written in Go.
-- [kvstore](https://github.com/ahammednibras8/kvstore) - a small Go key-value store project.
-- [secure-mcp-db](https://github.com/ahammednibras8/secure-mcp-db) - experiments around MCP and database access patterns.
-
 ## Stack
 
 - **Languages:** TypeScript, Python, Go, SQL
@@ -42,8 +35,7 @@ Technical areas I have worked on:
 
 ## Connect
 
-[Portfolio](https://ahammednibras.com/)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-a11f35?style=for-the-badge)](https://ahammednibras.com/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahammednibras737@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahammednibras8)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahammednibras8)
