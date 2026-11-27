@@ -37,7 +37,6 @@ Technical areas I have worked on:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-a11f35?style=for-the-badge)](https://ahammednibras.com/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahammednibras737@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahammednibras8)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahammednibras8)
 
 ---
